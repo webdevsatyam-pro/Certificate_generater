@@ -1,0 +1,124 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body{
+    padding: 24px;
+    background-color: antiquewhite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 12px;
+    align-items: center;
+}
+
+#form{
+    border: 1px solid gray;
+    padding: 24px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 24px;
+    max-width: 420px;
+    width: 98%;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 2px 2px 4px gray;
+    background-color: white;
+}
+
+#form h1{
+    text-align: center;
+   color: rgb(92, 92, 255);
+   margin-top: 24px;
+}
+
+#form p{
+    text-align: center;
+    margin-top: -12px;
+    margin-bottom: 24px;
+    color: gray;
+    font-size: 14px;
+}
+
+input,select{
+    padding: 6px 12px;
+    outline: none;
+    border: 1px solid gray;
+    border-radius: 4px;
+    transition: .5s ease;
+    width: 100%;
+}
+
+input:focus, select:focus{
+    border: 1.5px solid rgb(92, 92, 255);
+}
+
+fieldset{
+    padding: 12px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    border: 0.5px solid rgba(92, 92, 255, 0.511);
+}
+fieldset legend{
+    color: rgb(92, 92, 255);
+}
+
+#form div{
+    display: flex;
+    justify-content: center;
+}
+#form div button{
+    padding: 12px 24px;
+    border: none;
+    background-color: blue;
+    color: white;
+    font-size: 18px;
+    border-radius: 6px;
+}
+#form div button:hover{
+    background-color: rgb(0, 0, 134);
+    cursor: pointer;
+}
+
+#certificate{
+    grid-column: 2 / span 2;
+    font-size: 36px; 
+    line-height: 72px;
+    padding: 52px;
+}
+
+#certificate span{
+    text-decoration: underline;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+@media screen and (max-width:1280px) {
+    .container{
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    #certificate{
+        grid-column: 1 / span 1;    
+    }
+}
+
+@media screen and (max-width:600px) {
+    #certificate{
+        font-size: 28px; 
+        line-height: 52px;
+        padding:24px;}
+}

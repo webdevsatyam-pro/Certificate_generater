@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Certificate</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./main.js" defer></script>
+  </head>
+  <body>
+    <section class="container">
+      <form id="form">
+        <h1>Certificate Details</h1>
+        <p>Fill these details to generate certificate</p>
+        <fieldset>
+          <legend>Personal Information</legend>
+          <input
+            required
+            type="text"
+            name="name"
+            id="name"
+            placeholder="Enter your name" />
+          <input
+            required
+            type="text"
+            name="fatherName"
+            id="fatherName"
+            placeholder="Enter your father name" />
+          <select name="gender" id="gender">
+            <option value="">Choose your gender</option>
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+            <option value="other">Other</option>
+          </select>
+        </fieldset>
+
+        <fieldset>
+          <legend>Marks Details</legend>
+          <input
+            required
+            type="number"
+            name="obtainedMarks"
+            id="obtainedMarks"
+            placeholder="Obtained Marks" />
+          <input
+            required
+            type="number"
+            name="totalMarks"
+            id="totalMarks"
+            placeholder="Total Marks" />
+        </fieldset>
+        <div>
+          <button type="submit">Generate</button>
+        </div>
+      </form>
+
+      <p id="certificate">
+        This is certify that __________ S/O _____________ has scored _______in
+        Quiz Examination organized by Inflection ORG.
+      </p>
+    </section>
+
+    <script src="main.js"></script>
+     
+  </body>
+</html>
